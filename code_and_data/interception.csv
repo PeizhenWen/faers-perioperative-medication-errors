@@ -1,0 +1,5 @@
+error_cat,n_reports,n_intercepted,pct_intercepted,n_reached_serious,n_death,pct_death
+RouteError,802,0,0.0,538,262,32.7
+LASA,461,3,0.7,203,52,11.3
+DoseError,729,0,0.0,368,57,7.8
+TimingOther,613,2,0.3,195,30,4.9

@@ -1,0 +1,54 @@
+{
+  "lever3_txa_route_by_period": [
+    {
+      "period": "2013-2015 pre-ISO80369-6",
+      "n": 6,
+      "deaths": 3
+    },
+    {
+      "period": "2016-2020 rollout",
+      "n": 25,
+      "deaths": 0
+    },
+    {
+      "period": "2021-2025 post",
+      "n": 48,
+      "deaths": 10
+    }
+  ],
+  "lever3_txa_route_total": {
+    "n": 79,
+    "deaths": 13
+  },
+  "lever3_txa_route_neuraxial": {
+    "n": 68,
+    "deaths": 12
+  },
+  "lever4": {
+    "danger_n": 1263,
+    "danger_intercepted": 3,
+    "danger_pct_intercepted": 0.2,
+    "danger_death": 314,
+    "danger_pct_death": 24.9,
+    "panel_intercept_total": 5
+  },
+  "lever1_faers_triangulation": {
+    "txa_route_intrathecal_explicit": 64,
+    "txa_route_n": 79,
+    "txa_route_death": 13,
+    "txa_lasa_n": 49,
+    "txa_lasa_death": 11,
+    "txa_route_neuraxial_n": 68,
+    "txa_route_neuraxial_death": 12,
+    "txa_any_error_n": 128,
+    "txa_any_error_death": 24,
+    "txa_neuraxial_any_n": 101,
+    "txa_neuraxial_any_death": 23
+  },
+  "lever1_nmba_triangulation": {
+    "nmba_lasa_n": 82,
+    "nmba_lasa_death": 11,
+    "rocuronium_lasa_n": 35,
+    "rocuronium_lasa_death": 6
+  }
+}

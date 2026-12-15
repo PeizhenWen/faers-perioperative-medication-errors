@@ -1,0 +1,22 @@
+{
+ "N_total": 17223614,
+ "N_death": 1485690,
+ "N_ME_space": 918917,
+ "abuse_excluded_panel": 3705,
+ "panel_PS_reports": 119035,
+ "decision1_route": {
+  "periop_narrow_PS": 39258,
+  "note": "share retained by the narrow definition (injectable/neuraxial/inhalational/parenteral)"
+ },
+ "decision2_fatal_metric": {
+  "approach": "death-vs-non-death ROR_death within the medication-error report space, plus the reporting case-fatality proportion; disproportionality inside the fatal subset is not used",
+  "death_signals_n": 13
+ },
+ "decision3_error_taxonomy": {
+  "clean_PTs_kept": 42,
+  "note": "bare Overdose/Underdose, generic Medication error and device/occupational PTs excluded; map anchored to MedDRA 29.0 (Supplementary Tables S21-S22)"
+ },
+ "std_signals_BHsig": 34,
+ "logit_note": "2x2 estimates in death_signals; the adjusted model is fitted in 04_logistic.py",
+ "quarters_loaded": 54
+}

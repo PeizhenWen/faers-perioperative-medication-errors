@@ -1,0 +1,33 @@
+{
+  "vibration": {
+    "tranexamic acid·RouteError": {
+      "median": 14.2,
+      "lo": 8.0,
+      "hi": 26.8,
+      "pct_specs_signal": 100.0
+    },
+    "tranexamic acid·LASA": {
+      "median": 35.1,
+      "lo": 21.8,
+      "hi": 56.4,
+      "pct_specs_signal": 100.0
+    },
+    "rocuronium·LASA": {
+      "median": 10.1,
+      "lo": 7.7,
+      "hi": 12.7,
+      "pct_specs_signal": 100.0
+    },
+    "vecuronium·LASA": {
+      "median": 78.2,
+      "lo": 36.3,
+      "hi": 130.1,
+      "pct_specs_signal": 100.0
+    },
+    "LASA_signal_count": {
+      "median": 19,
+      "lo": 18,
+      "hi": 19
+    }
+  }
+}

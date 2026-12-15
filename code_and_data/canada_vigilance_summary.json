@@ -1,0 +1,144 @@
+{
+  "snapshot": "20260331",
+  "N_reports_total": 1252950,
+  "tranexamic_acid": {
+    "n_reports": 966,
+    "n_suspect": 226,
+    "n_error_PT_present": 14,
+    "n_error_PT_suspect": 4,
+    "n_neuraxial_route_suspect": 1,
+    "intrathecal_product_confusion_report": {
+      "report_id": "967615",
+      "routes": [
+        "Intrathecal"
+      ],
+      "role": "Suspect",
+      "reactions": [
+        "Dyskinesia",
+        "Bedridden",
+        "Impaired quality of life",
+        "Seizure",
+        "Disability",
+        "Product selection issue",
+        "Pain",
+        "Product design confusion"
+      ],
+      "error_PTs": [
+        "Product design confusion",
+        "Product selection issue"
+      ],
+      "toxidrome": [
+        "Seizure"
+      ],
+      "date_received": "09-SEP-21",
+      "age": "19",
+      "sex": "Female",
+      "seriousness": "Serious",
+      "outcome": "Recovered/resolved with sequelae",
+      "reporter": "Pharmacist"
+    }
+  },
+  "rocuronium": {
+    "n_reports": 701,
+    "n_suspect": 297,
+    "n_error_PT_present": 10,
+    "n_error_PT_suspect": 6,
+    "records": [
+      {
+        "report_id": "1151946",
+        "routes": [
+          ""
+        ],
+        "role": "Suspect",
+        "error_PTs": [
+          "Medication error"
+        ],
+        "toxidrome": [
+          "Neuromuscular blocking therapy"
+        ]
+      },
+      {
+        "report_id": "724973",
+        "routes": [
+          "Unknown"
+        ],
+        "role": "Suspect",
+        "error_PTs": [
+          "Product administration error"
+        ],
+        "toxidrome": [
+          "Respiratory arrest"
+        ]
+      },
+      {
+        "report_id": "902099063",
+        "routes": [
+          "Unknown"
+        ],
+        "role": "Suspect",
+        "error_PTs": [
+          "Medication error"
+        ],
+        "toxidrome": [
+          "Death"
+        ]
+      },
+      {
+        "report_id": "902117433",
+        "routes": [
+          "Unknown"
+        ],
+        "role": "Suspect",
+        "error_PTs": [
+          "Product administration error"
+        ],
+        "toxidrome": [
+          "Respiratory arrest"
+        ]
+      },
+      {
+        "report_id": "902704154",
+        "routes": [
+          "Intra-uterine"
+        ],
+        "role": "Suspect",
+        "error_PTs": [
+          "Accidental exposure to product"
+        ],
+        "toxidrome": [
+          "Neuromuscular blockade",
+          "Paralysis"
+        ]
+      },
+      {
+        "report_id": "902743143",
+        "routes": [
+          "Unknown"
+        ],
+        "role": "Suspect",
+        "error_PTs": [
+          "Product administration error"
+        ],
+        "toxidrome": [
+          "Respiratory arrest"
+        ]
+      }
+    ],
+    "n_fatal_error": 1,
+    "n_wrongroute_error": 1,
+    "n_respiratory_arrest_error": 3,
+    "n_paralysis_error": 2
+  },
+  "vecuronium": {
+    "n_reports": 92,
+    "n_suspect": 26,
+    "n_error_PT_present": 1,
+    "n_error_PT_suspect": 0,
+    "records": [],
+    "n_fatal_error": 0,
+    "n_wrongroute_error": 0,
+    "n_respiratory_arrest_error": 0,
+    "n_paralysis_error": 0
+  },
+  "verdict": "POSITIVE independent corroboration: an independent MedDRA-coded national database captures the intrathecal-tranexamic-acid product-confusion catastrophe (seizure + permanent disability, tranexamic acid the suspect drug) and — where the NMBA is the suspect drug — rocuronium wrong-route / respiratory-arrest / fatal medication errors, with the defining wrong-route (paralytic) and product-confusion (tranexamic-acid) PTs actively coded — directly contra the JADER coding-practice limitation. Exemplars are restricted to reports where the drug is a SUSPECT (not concomitant) drug."
+}

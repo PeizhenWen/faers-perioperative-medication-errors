@@ -1,0 +1,111 @@
+{
+  "snapshot": "202606",
+  "N_cases": 1037161,
+  "N_death_cases": 83029,
+  "db_wide_wrong_route_PT_rows": 51,
+  "db_wide_lasa_PT_rows": 2,
+  "drugs": {
+    "tranexamic acid": {
+      "n_reports": 943,
+      "n_death": 45,
+      "n_wrong_route_PT": 0,
+      "n_wrong_route_PT_death": 0,
+      "n_lasa_PT": 0,
+      "n_lasa_PT_death": 0,
+      "n_seizure": 58,
+      "n_seizure_death": 0,
+      "n_intrathecal_route": 1,
+      "route_top": {
+        "\u7d4c\u53e3": 619,
+        "\u4e0d\u660e": 133,
+        "\u9759\u8108\u5185\uff08\u660e\u8a18\u3055\u308c\u3066\u3044\u306a\u3044\u5834\u5408\uff09": 113,
+        "\u9759\u8108\u5185\u70b9\u6ef4": 72,
+        "\u7d4c\u80ce\u76e4": 7,
+        "\u975e\u7d4c\u53e3": 4
+      }
+    },
+    "rocuronium": {
+      "n_reports": 2360,
+      "n_death": 51,
+      "n_wrong_route_PT": 0,
+      "n_wrong_route_PT_death": 0,
+      "n_lasa_PT": 0,
+      "n_lasa_PT_death": 0,
+      "n_seizure": 65,
+      "n_seizure_death": 1,
+      "n_intrathecal_route": 12,
+      "route_top": {
+        "\u9759\u8108\u5185\uff08\u660e\u8a18\u3055\u308c\u3066\u3044\u306a\u3044\u5834\u5408\uff09": 1507,
+        "\u4e0d\u660e": 625,
+        "\u9759\u8108\u5185\u70b9\u6ef4": 120,
+        "\u975e\u7d4c\u53e3": 56,
+        "\u7d4c\u80ce\u76e4": 55,
+        "\u9759\u8108\u5185\uff08\u660e\u8a18\u3055\u308c\u3066\u3044\u306a\u3044\u5834\u5408\uff09;\u9759\u8108\u5185\uff08\u660e\u8a18\u3055\u308c\u3066\u3044\u306a\u3044\u5834\u5408\uff09": 36
+      }
+    },
+    "vecuronium": {
+      "n_reports": 397,
+      "n_death": 25,
+      "n_wrong_route_PT": 0,
+      "n_wrong_route_PT_death": 0,
+      "n_lasa_PT": 0,
+      "n_lasa_PT_death": 0,
+      "n_seizure": 18,
+      "n_seizure_death": 3,
+      "n_intrathecal_route": 2,
+      "route_top": {
+        "\u9759\u8108\u5185\uff08\u660e\u8a18\u3055\u308c\u3066\u3044\u306a\u3044\u5834\u5408\uff09": 313,
+        "\u4e0d\u660e": 60,
+        "\u9759\u8108\u5185\u70b9\u6ef4": 55,
+        "\u9759\u8108\u5185\u6025\u901f": 19,
+        "\u7d4c\u80ce\u76e4": 2,
+        "\u786c\u819c\u5916": 2
+      }
+    },
+    "succinylcholine": {
+      "n_reports": 119,
+      "n_death": 16,
+      "n_wrong_route_PT": 0,
+      "n_wrong_route_PT_death": 0,
+      "n_lasa_PT": 0,
+      "n_lasa_PT_death": 0,
+      "n_seizure": 4,
+      "n_seizure_death": 1,
+      "n_intrathecal_route": 0,
+      "route_top": {
+        "\u9759\u8108\u5185\uff08\u660e\u8a18\u3055\u308c\u3066\u3044\u306a\u3044\u5834\u5408\uff09": 77,
+        "\u4e0d\u660e": 28,
+        "\u9759\u8108\u5185\u6025\u901f": 13,
+        "\u7d4c\u80ce\u76e4": 9,
+        "\u9759\u8108\u5185\u70b9\u6ef4": 7,
+        "\u975e\u7d4c\u53e3": 2
+      }
+    },
+    "cisatracurium": {
+      "n_reports": 0,
+      "n_death": 0,
+      "n_wrong_route_PT": 0,
+      "n_wrong_route_PT_death": 0,
+      "n_lasa_PT": 0,
+      "n_lasa_PT_death": 0,
+      "n_seizure": 0,
+      "n_seizure_death": 0,
+      "n_intrathecal_route": 0,
+      "route_top": {}
+    },
+    "atracurium": {
+      "n_reports": 0,
+      "n_death": 0,
+      "n_wrong_route_PT": 0,
+      "n_wrong_route_PT_death": 0,
+      "n_lasa_PT": 0,
+      "n_lasa_PT_death": 0,
+      "n_seizure": 0,
+      "n_seizure_death": 0,
+      "n_intrathecal_route": 0,
+      "route_top": {}
+    }
+  },
+  "nmba_union_reports": 2848,
+  "nmba_union_wrong_route_or_lasa_PT": 0
+}

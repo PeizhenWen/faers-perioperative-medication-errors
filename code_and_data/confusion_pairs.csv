@@ -1,0 +1,71 @@
+drug_a,drug_b,n_reports,n_death,cfr
+epinephrine,lidocaine,21,2,0.095
+bupivacaine,lidocaine,16,0,0.0
+ephedrine,epinephrine,14,0,0.0
+bupivacaine,tranexamic acid,12,4,0.333
+bupivacaine,epinephrine,11,1,0.091
+neostigmine,phenylephrine,10,0,0.0
+rocuronium,succinylcholine,9,0,0.0
+atracurium,midazolam,9,0,0.0
+epinephrine,phenylephrine,8,0,0.0
+ephedrine,phenylephrine,8,0,0.0
+bupivacaine,fentanyl,8,3,0.375
+rocuronium,sugammadex,6,0,0.0
+propofol,tranexamic acid,5,1,0.2
+midazolam,vecuronium,4,3,0.75
+phenylephrine,succinylcholine,4,0,0.0
+lidocaine,rocuronium,3,0,0.0
+fentanyl,midazolam,3,0,0.0
+norepinephrine,phenylephrine,3,0,0.0
+midazolam,norepinephrine,3,0,0.0
+midazolam,rocuronium,3,0,0.0
+fentanyl,ropivacaine,3,0,0.0
+bupivacaine,etomidate,3,0,0.0
+ketamine,lidocaine,2,0,0.0
+bupivacaine,ropivacaine,2,0,0.0
+lidocaine,norepinephrine,2,2,1.0
+epinephrine,norepinephrine,2,0,0.0
+cisatracurium,midazolam,2,0,0.0
+bupivacaine,propofol,2,0,0.0
+fentanyl,propofol,2,0,0.0
+propofol,vecuronium,2,1,0.5
+cisatracurium,lidocaine,2,0,0.0
+midazolam,tranexamic acid,2,1,0.5
+norepinephrine,tranexamic acid,2,0,0.0
+succinylcholine,vecuronium,2,1,0.5
+fentanyl,vecuronium,1,0,0.0
+lidocaine,ropivacaine,1,0,0.0
+ephedrine,succinylcholine,1,0,0.0
+epinephrine,tranexamic acid,1,0,0.0
+lidocaine,sugammadex,1,0,0.0
+ephedrine,rocuronium,1,0,0.0
+fentanyl,phenylephrine,1,0,0.0
+midazolam,sugammadex,1,0,0.0
+epinephrine,ketamine,1,0,0.0
+rocuronium,vecuronium,1,0,0.0
+rocuronium,tranexamic acid,1,0,0.0
+fentanyl,sufentanil,1,0,0.0
+epinephrine,sufentanil,1,0,0.0
+epinephrine,succinylcholine,1,0,0.0
+remifentanil,sevoflurane,1,0,0.0
+lidocaine,propofol,1,0,0.0
+fentanyl,norepinephrine,1,1,1.0
+phenylephrine,rocuronium,1,0,0.0
+midazolam,propofol,1,1,1.0
+midazolam,succinylcholine,1,1,1.0
+propofol,sevoflurane,1,0,0.0
+propofol,succinylcholine,1,1,1.0
+succinylcholine,tranexamic acid,1,1,1.0
+tranexamic acid,vecuronium,1,1,1.0
+atracurium,protamine,1,0,0.0
+propofol,remifentanil,1,0,0.0
+epinephrine,sevoflurane,1,0,0.0
+epinephrine,remifentanil,1,0,0.0
+epinephrine,propofol,1,0,0.0
+neostigmine,norepinephrine,1,0,0.0
+fentanyl,lidocaine,1,0,0.0
+fentanyl,rocuronium,1,1,1.0
+cisatracurium,succinylcholine,1,0,0.0
+epinephrine,ropivacaine,1,0,0.0
+cisatracurium,vecuronium,1,0,0.0
+ropivacaine,tranexamic acid,1,0,0.0

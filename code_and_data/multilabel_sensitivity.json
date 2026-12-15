@@ -1,0 +1,142 @@
+{
+  "estimand": "Pre-specified sensitivity analysis (iv) of Manuscript 2.6 / PROTOCOL 7: mutually-exclusive versus multi-label medication-error typing, applied to E1 (reporting disproportionality) in the main cohort (deduplicated FAERS, primary suspect, narrow perioperative route, abuse/intentional indications excluded). Reporting signals only — not incidence, risk or a causal effect.",
+  "why_exclusive_is_primary": "Under multi-label typing a report carrying preferred terms from more than one category enters more than one 2x2 table, so the four error-type contrasts are no longer independent and reports are double-counted; the mutually-exclusive priority assignment (route > LASA > dose > timing) avoids this and is therefore the primary analysis. This sensitivity shows the signal set does not depend on that choice.",
+  "ME_report_space": 918917,
+  "reports_with_more_than_one_error_category": 26796,
+  "pct_reports_multi_category": 2.92,
+  "mutually_exclusive": {
+    "signals_total": 34,
+    "by_error_type": {
+      "RouteError": 9,
+      "LASA": 19,
+      "DoseError": 1,
+      "TimingOther": 5
+    }
+  },
+  "multi_label": {
+    "signals_total": 35,
+    "by_error_type": {
+      "RouteError": 9,
+      "LASA": 19,
+      "DoseError": 1,
+      "TimingOther": 6
+    }
+  },
+  "concordance": {
+    "signals_in_both": 34,
+    "only_mutually_exclusive": [],
+    "only_multi_label": [
+      "vecuronium·TimingOther"
+    ]
+  },
+  "LASA_signals_exclusive": 19,
+  "LASA_signals_multilabel": 19,
+  "panel_cohort_overlap": {
+    "description": "Multi-category overlap restricted to the medication-error reports inside the perioperative main cohort — the reports that actually populate the 2x2 tables. The FAERS-wide figure understates the perturbation delivered to the analysed cells.",
+    "panel_ME_reports": 2605,
+    "panel_multi_category_reports": 226,
+    "pct_panel_multi_category": 8.7,
+    "txa_LASA_reports_exclusive": 49,
+    "txa_LASA_reports_multilabel": 82
+  },
+  "event_set_growth_by_type": {
+    "RouteError": {
+      "exclusive_events": 67965,
+      "multilabel_events": 67965,
+      "pct_growth": 0.0,
+      "identical_by_construction": true
+    },
+    "LASA": {
+      "exclusive_events": 19388,
+      "multilabel_events": 19996,
+      "pct_growth": 3.1,
+      "identical_by_construction": false
+    },
+    "DoseError": {
+      "exclusive_events": 676024,
+      "multilabel_events": 681951,
+      "pct_growth": 0.9,
+      "identical_by_construction": false
+    },
+    "TimingOther": {
+      "exclusive_events": 155540,
+      "multilabel_events": 176662,
+      "pct_growth": 13.6,
+      "identical_by_construction": false
+    }
+  },
+  "route_row_is_identity": true,
+  "signal_cells_exclusive": [
+    "atracurium·LASA",
+    "atracurium·TimingOther",
+    "bupivacaine·LASA",
+    "bupivacaine·RouteError",
+    "cisatracurium·LASA",
+    "ephedrine·LASA",
+    "epinephrine·LASA",
+    "epinephrine·RouteError",
+    "epinephrine·TimingOther",
+    "etomidate·LASA",
+    "fentanyl·LASA",
+    "fentanyl·RouteError",
+    "ketamine·LASA",
+    "lidocaine·LASA",
+    "lidocaine·RouteError",
+    "midazolam·LASA",
+    "neostigmine·LASA",
+    "norepinephrine·DoseError",
+    "norepinephrine·LASA",
+    "norepinephrine·RouteError",
+    "norepinephrine·TimingOther",
+    "phenylephrine·LASA",
+    "phenylephrine·TimingOther",
+    "propofol·RouteError",
+    "remifentanil·RouteError",
+    "rocuronium·LASA",
+    "ropivacaine·LASA",
+    "ropivacaine·RouteError",
+    "succinylcholine·LASA",
+    "sugammadex·LASA",
+    "tranexamic acid·LASA",
+    "tranexamic acid·RouteError",
+    "tranexamic acid·TimingOther",
+    "vecuronium·LASA"
+  ],
+  "signal_cells_multilabel": [
+    "atracurium·LASA",
+    "atracurium·TimingOther",
+    "bupivacaine·LASA",
+    "bupivacaine·RouteError",
+    "cisatracurium·LASA",
+    "ephedrine·LASA",
+    "epinephrine·LASA",
+    "epinephrine·RouteError",
+    "epinephrine·TimingOther",
+    "etomidate·LASA",
+    "fentanyl·LASA",
+    "fentanyl·RouteError",
+    "ketamine·LASA",
+    "lidocaine·LASA",
+    "lidocaine·RouteError",
+    "midazolam·LASA",
+    "neostigmine·LASA",
+    "norepinephrine·DoseError",
+    "norepinephrine·LASA",
+    "norepinephrine·RouteError",
+    "norepinephrine·TimingOther",
+    "phenylephrine·LASA",
+    "phenylephrine·TimingOther",
+    "propofol·RouteError",
+    "remifentanil·RouteError",
+    "rocuronium·LASA",
+    "ropivacaine·LASA",
+    "ropivacaine·RouteError",
+    "succinylcholine·LASA",
+    "sugammadex·LASA",
+    "tranexamic acid·LASA",
+    "tranexamic acid·RouteError",
+    "tranexamic acid·TimingOther",
+    "vecuronium·LASA",
+    "vecuronium·TimingOther"
+  ]
+}

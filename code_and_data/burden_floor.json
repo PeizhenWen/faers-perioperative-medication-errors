@@ -1,0 +1,26 @@
+{
+  "faers_floor": {
+    "intrathecal_explicit_reports": 64,
+    "wrong_route_reports": 79,
+    "wrong_route_deaths": 13,
+    "neuraxial_reports": 68,
+    "neuraxial_deaths": 12,
+    "window_years": 13.5,
+    "intrathecal_per_year": 4.7,
+    "wrong_route_per_year": 5.9,
+    "deaths_per_year": 1.0
+  },
+  "literature_floor": {
+    "source": "Patel 2023, Eur J Anaesthesiol (PMID 36877159, DOI 10.1097/EJA.0000000000001812)",
+    "intrathecal_errors": 22,
+    "deaths": 8,
+    "fatal_pct": 36.0,
+    "window_years": 4.2,
+    "errors_per_year": 5.3,
+    "deaths_per_year": 1.9
+  },
+  "convergence": {
+    "documented_events_per_year_floor": 5.0,
+    "statement": "Two independent capture systems (US-anchored FAERS and the international published literature) each document ~5 accidental intrathecal/neuraxial tranexamic-acid errors per year. Because both under-capture, this is a LOWER BOUND on the true burden, not an incidence; the true rate cannot be point-estimated from spontaneous data. Even this floor is unacceptable for a 100%-preventable wrong-route never-event with >50% death-or-permanent-harm."
+  }
+}

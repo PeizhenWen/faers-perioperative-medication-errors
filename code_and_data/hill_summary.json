@@ -1,0 +1,65 @@
+{
+  "target": "wrong-route / neuraxial tranexamic acid",
+  "framing": "Bradford Hill viewpoints assessed to gauge whether the wrong-route->injury inference is actionable; NOT a claim of population incidence or a causal effect size (FAERS has no denominator).",
+  "viewpoints": [
+    {
+      "viewpoint": "Strength",
+      "status": "satisfied",
+      "evidence": "Strong fatal disproportionality (ROR_death 6.9; reporting ROR 26.6); E-value 10.4 (CI bound 5.4) — an unmeasured confounder would need this strength on both exposure and death to explain it away.",
+      "value": "ROR_death 6.9; E-value 10.4/5.4"
+    },
+    {
+      "viewpoint": "Consistency",
+      "status": "satisfied",
+      "evidence": "Signal in 100.0% of the 32 specifications; survives empirical-null calibration (q=0.001); significant in all 13/13 leave-one-year fits; stronger outside the US (ex-US ROR_death 8.0 vs US 3.4); and reproduced across two independent capture systems (FAERS 101 neuraxial reports vs 22 published cases).",
+      "value": "100% specs; ex-US 8.0>US 3.4; calibration q=0.001"
+    },
+    {
+      "viewpoint": "Temporality",
+      "status": "inherent",
+      "evidence": "Temporality is structural for a wrong-route event — the misconnection necessarily precedes the injury; empirically the signal accrued and persisted across the NRFit rollout (6→25→48 reports).",
+      "value": "inherent; 6→25→48"
+    },
+    {
+      "viewpoint": "Biological plausibility",
+      "status": "satisfied",
+      "evidence": "Intrathecal tranexamic acid is a glycine/GABA-A antagonist that causes refractory status epilepticus and ventricular arrhythmia — an established, mechanistically specific toxidrome [mohseni2009; hatch2015].",
+      "value": "established intrathecal-TXA neurotoxic mechanism"
+    },
+    {
+      "viewpoint": "Coherence",
+      "status": "satisfied",
+      "evidence": "Collider-free life-threatening-but-non-fatal disproportionality (ROR 62.9) corroborates the death signal without the death collider; the drug-held-constant LASA axis is independently significant (within-drug OR_death 2.6); both the wrong-route and drug-confusion axes light up for the same agent.",
+      "value": "LT-non-fatal ROR 62.9; within-drug LASA OR 2.6"
+    },
+    {
+      "viewpoint": "Analogy",
+      "status": "satisfied",
+      "evidence": "Directly analogous to the canonical wrong-route neuraxial never-events — intrathecal vinca alkaloids and other wrong-route/wrong-drug catastrophes — that motivated engineered connector standards [viscusi2020].",
+      "value": "vinca-alkaloid / wrong-route never-event class"
+    },
+    {
+      "viewpoint": "Experiment",
+      "status": "partial",
+      "evidence": "The engineered barrier (ISO 80369-6/NRFit) is a quasi-experimental intervention; its rollout has not yet been followed by a decline in reports, consistent with incomplete adoption — informative but not yet confirmatory.",
+      "value": "NRFit rollout: no decline yet (still-progressing adoption)"
+    },
+    {
+      "viewpoint": "Specificity",
+      "status": "not_applicable",
+      "evidence": "Not applicable: a wrong-route never-event is not expected to have a one-cause-one-effect specificity, and spontaneous data cannot assess it.",
+      "value": "N/A (never-event)"
+    },
+    {
+      "viewpoint": "Biological gradient (dose-response)",
+      "status": "not_applicable",
+      "evidence": "Not applicable: intrathecal administration is a binary route error, not a graded dose; no dose-response is expected or estimable.",
+      "value": "N/A (binary route error)"
+    }
+  ],
+  "n_satisfied": 5,
+  "n_inherent": 1,
+  "n_partial": 1,
+  "n_not_applicable": 2,
+  "documented_floor_per_year": 5.0
+}

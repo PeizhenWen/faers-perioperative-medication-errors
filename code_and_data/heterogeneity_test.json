@@ -1,0 +1,191 @@
+{
+  "estimand": "Heterogeneity of the drug-held-constant (within-drug) incremental odds of death ACROSS the four mutually-exclusive medication-error types, fentanyl excluded. Reporting-signal heterogeneity only — not incidence, risk or a causal effect.",
+  "why": "Section 3.6 / Table S7 report four separately-pooled MH estimates and note that only LASA remains significantly elevated. That is a difference-in-significance statement; this stage tests the difference itself, so finding (a) does not rest on comparing which CIs exclude 1.",
+  "fentanyl_excluded": true,
+  "pooled_estimates_no_fentanyl": {
+    "RouteError": {
+      "MH_OR": 1.07,
+      "lo": 0.76,
+      "hi": 1.5,
+      "k_drugs": 13
+    },
+    "LASA": {
+      "MH_OR": 1.58,
+      "lo": 1.17,
+      "hi": 2.13,
+      "k_drugs": 19
+    },
+    "DoseError": {
+      "MH_OR": 1.13,
+      "lo": 0.83,
+      "hi": 1.52,
+      "k_drugs": 16
+    },
+    "TimingOther": {
+      "MH_OR": 0.78,
+      "lo": 0.53,
+      "hi": 1.16,
+      "k_drugs": 16
+    }
+  },
+  "test_A_cochran_Q": {
+    "description": "Cochran Q homogeneity of the four MH pooled OR_death (Robins-Breslow-Greenland SEs); H0 = the four error types share one common within-drug OR of death.",
+    "Q": 8.09,
+    "df": 3,
+    "p": 0.0442,
+    "I2_percent": 62.9,
+    "reject_homogeneity_at_0.05": true
+  },
+  "test_C_shared_referent_calibration": {
+    "description": "Cochran Q assumes the four type-specific estimates are independent, but within every drug they share the SAME error-free referent arm, which correlates them positively. Parametric bootstrap of the actual design under H0 (one common within-drug OR, one shared control arm redrawn per drug), 10,000 replicates, fixed seed 20260720.",
+    "replicates": 10000,
+    "seed": 20260720,
+    "null_mean_Q": 2.88,
+    "chi2_df_mean": 3,
+    "null_Q_95th_percentile": 7.4,
+    "chi2_95th_percentile": 7.81,
+    "empirical_type_I_at_nominal_0.05": 0.041,
+    "calibrated_p": 0.0353,
+    "nominal_chi2_p": 0.0442,
+    "direction": "conservative",
+    "note": "CONDITIONAL RESULT — read with 'between_drug_dispersion' below. Under a FIXED-EFFECT null (one common within-drug OR for every drug) the design makes the nominal Cochran Q mildly conservative and the calibrated p is 0.035 rather than 0.044. That null, however, is not what the data look like: within each error type the per-drug estimates are themselves dispersed, and under a random-effects null with that dispersion the nominal Q becomes ANTI-conservative. The heterogeneity result is therefore borderline, not strengthened.",
+    "nuisance_sensitivity": {
+      "replicates": 4000,
+      "description": "The bootstrap needs two nuisance choices: the common null odds ratio and the continuity correction on the per-drug baseline. Both are varied here (4,000 replicates each) to show the direction of the calibration does not depend on them.",
+      "grid": [
+        {
+          "vary": "null_OR",
+          "setting": "inverse-variance mean (primary)",
+          "OR_null": 1.153,
+          "continuity": 0.5,
+          "empirical_type_I": 0.043,
+          "calibrated_p": 0.038
+        },
+        {
+          "vary": "null_OR",
+          "setting": "MH pooled over all error rows",
+          "OR_null": 1.129,
+          "continuity": 0.5,
+          "empirical_type_I": 0.0452,
+          "calibrated_p": 0.0372
+        },
+        {
+          "vary": "null_OR",
+          "setting": "unweighted geometric mean",
+          "OR_null": 1.104,
+          "continuity": 0.5,
+          "empirical_type_I": 0.0432,
+          "calibrated_p": 0.0367
+        },
+        {
+          "vary": "null_OR",
+          "setting": "exactly 1.0",
+          "OR_null": 1.0,
+          "continuity": 0.5,
+          "empirical_type_I": 0.039,
+          "calibrated_p": 0.0338
+        },
+        {
+          "vary": "continuity_correction",
+          "setting": "eps=0.0",
+          "OR_null": 1.153,
+          "continuity": 0.0,
+          "empirical_type_I": 0.047,
+          "calibrated_p": 0.0413
+        },
+        {
+          "vary": "continuity_correction",
+          "setting": "eps=0.5",
+          "OR_null": 1.153,
+          "continuity": 0.5,
+          "empirical_type_I": 0.041,
+          "calibrated_p": 0.0345
+        },
+        {
+          "vary": "continuity_correction",
+          "setting": "eps=1.0",
+          "OR_null": 1.153,
+          "continuity": 1.0,
+          "empirical_type_I": 0.0425,
+          "calibrated_p": 0.038
+        }
+      ],
+      "empirical_type_I_range": [
+        0.039,
+        0.047
+      ],
+      "calibrated_p_range": [
+        0.0338,
+        0.0413
+      ],
+      "type_I_never_exceeds_nominal": true,
+      "calibrated_p_never_exceeds_nominal": true,
+      "scope": "These two nuisances leave the fixed-effect reading intact; the decisive one is between-drug dispersion, reported separately below."
+    },
+    "referent_dependence_decomposition": {
+      "description": "Same fixed-effect null, shared vs independent error-free referent arms. The gap is the part of the conservatism actually attributable to the shared referent; the remainder is a sparse-cell / Robins-Breslow-Greenland-variance property.",
+      "type_I_shared_referent": 0.0382,
+      "type_I_independent_referents": 0.0425,
+      "attributable_to_shared_referent": 0.0043
+    },
+    "between_drug_dispersion": {
+      "replicates": 4000,
+      "description": "The fixed-effect null assumes every drug shares one within-drug OR. It does not: DerSimonian-Laird between-drug SDs of the per-drug log OR, estimated WITHIN each error type from the same frozen 2x2 cells, are given below. Re-running the H0 bootstrap with a between-drug random effect of SD tau shows the nominal Cochran Q turns anti-conservative well below the observed dispersion.",
+      "tau_within_error_type": {
+        "RouteError": {
+          "tau": 0.901,
+          "Q": 35.87,
+          "df": 12
+        },
+        "LASA": {
+          "tau": 0.64,
+          "Q": 33.67,
+          "df": 18
+        },
+        "DoseError": {
+          "tau": 0.242,
+          "Q": 17.38,
+          "df": 15
+        },
+        "TimingOther": {
+          "tau": 0.541,
+          "Q": 21.15,
+          "df": 15
+        }
+      },
+      "tau_range_observed": [
+        0.24,
+        0.9
+      ],
+      "bootstrap_by_tau": [
+        {
+          "tau": 0.0,
+          "empirical_type_I": 0.0428,
+          "calibrated_p": 0.039,
+          "direction": "conservative"
+        },
+        {
+          "tau": 0.25,
+          "empirical_type_I": 0.0597,
+          "calibrated_p": 0.053,
+          "direction": "anti-conservative"
+        },
+        {
+          "tau": 0.5,
+          "empirical_type_I": 0.1163,
+          "calibrated_p": 0.109,
+          "direction": "anti-conservative"
+        }
+      ],
+      "verdict": "Cochran Q is conservative ONLY under a fixed-effect null; at the dispersion actually present it is anti-conservative, so the formal heterogeneity result must be reported as borderline and must not be upgraded on the strength of the tau=0 calibration."
+    }
+  },
+  "test_B_lrt_drug_stratified_logit": {
+    "description": "Likelihood-ratio test, drug-stratified logistic regression (IRLS, cross-checked against Newton-Raphson): type-specific error effects vs a single common 'any error' effect.",
+    "LR_chi2": 8.6,
+    "df": 3,
+    "p": 0.0352,
+    "reject_at_0.05": true
+  },
+  "interpretation": "BORDERLINE. The four error types differ nominally in their within-drug incremental lethality (Cochran Q p<0.05, concordant with the LRT), so the error type does modify the odds of death beyond a generic error effect. The test licenses the ORDINAL claim that LASA/wrong-drug carries the highest clean incremental lethality; it is borderline and does not license a precise magnitude, consistent with the paper's signal-not-incidence framing."
+}

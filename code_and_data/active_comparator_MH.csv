@@ -1,0 +1,5 @@
+error_cat,k_drugs,MH_OR_death,MH_OR_death_lo,MH_OR_death_hi,MH_OR_death_no_fentanyl,MH_OR_death_no_fentanyl_lo,MH_OR_death_no_fentanyl_hi
+RouteError,14,4.03,3.33,4.89,1.07,0.76,1.5
+LASA,20,1.43,1.07,1.92,1.58,1.17,2.13
+DoseError,17,1.0,0.76,1.33,1.13,0.83,1.52
+TimingOther,17,0.69,0.47,1.0,0.78,0.53,1.16

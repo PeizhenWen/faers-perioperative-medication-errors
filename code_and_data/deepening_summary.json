@@ -1,0 +1,67 @@
+{
+  "confusion_pairs_total": 226,
+  "confusion_pairs_distinct": 70,
+  "top_confusion_pairs": [
+    {
+      "drug_a": "epinephrine",
+      "drug_b": "lidocaine",
+      "n_reports": 21,
+      "n_death": 2,
+      "cfr": 0.095
+    },
+    {
+      "drug_a": "bupivacaine",
+      "drug_b": "lidocaine",
+      "n_reports": 16,
+      "n_death": 0,
+      "cfr": 0.0
+    },
+    {
+      "drug_a": "ephedrine",
+      "drug_b": "epinephrine",
+      "n_reports": 14,
+      "n_death": 0,
+      "cfr": 0.0
+    },
+    {
+      "drug_a": "bupivacaine",
+      "drug_b": "tranexamic acid",
+      "n_reports": 12,
+      "n_death": 4,
+      "cfr": 0.333
+    },
+    {
+      "drug_a": "bupivacaine",
+      "drug_b": "epinephrine",
+      "n_reports": 11,
+      "n_death": 1,
+      "cfr": 0.091
+    },
+    {
+      "drug_a": "neostigmine",
+      "drug_b": "phenylephrine",
+      "n_reports": 10,
+      "n_death": 0,
+      "cfr": 0.0
+    },
+    {
+      "drug_a": "rocuronium",
+      "drug_b": "succinylcholine",
+      "n_reports": 9,
+      "n_death": 0,
+      "cfr": 0.0
+    },
+    {
+      "drug_a": "atracurium",
+      "drug_b": "midazolam",
+      "n_reports": 9,
+      "n_death": 0,
+      "cfr": 0.0
+    }
+  ],
+  "severity_signals_serious": 43,
+  "pediatric_signals": 9,
+  "fentanyl_route_pct_US": 86.4,
+  "fentanyl_route_pct_consumer": 1.9,
+  "txa_route_pct_US": 69.6
+}

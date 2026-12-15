@@ -1,0 +1,14 @@
+drug,error_cat,n_reports,pct_HCP,pct_consumer,pct_lawyer,pct_unknown
+rocuronium,LASA,35,74.3,17.1,0.0,8.6
+vecuronium,LASA,11,81.8,18.2,0.0,0.0
+bupivacaine,RouteError,69,94.2,2.9,0.0,2.9
+bupivacaine,LASA,33,93.9,3.0,0.0,3.0
+ropivacaine,LASA,14,100.0,0.0,0.0,0.0
+lidocaine,LASA,56,89.3,1.8,0.0,8.9
+norepinephrine,DoseError,51,84.3,3.9,0.0,11.8
+epinephrine,LASA,87,78.2,11.5,1.1,9.2
+epinephrine,DoseError,282,47.9,46.8,1.1,4.3
+fentanyl,RouteError,264,97.7,1.9,0.0,0.4
+fentanyl,DoseError,43,74.4,20.9,0.0,4.7
+tranexamic acid,RouteError,79,92.4,0.0,0.0,7.6
+tranexamic acid,LASA,49,91.8,0.0,0.0,8.2

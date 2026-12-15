@@ -1,0 +1,3 @@
+missing_term,n_reports,under_pt,pt_code,llt_currency,mapped_synonym
+Drug administration error,25018,Product administration error,10081576,Y,PRODUCT ADMINISTRATION ERROR
+Product administered to patient of inappropriate age,6656,Product administered to patient of inappropriate age,10081578,Y,DRUG ADMINISTERED TO PATIENT OF INAPPROPRIATE AGE

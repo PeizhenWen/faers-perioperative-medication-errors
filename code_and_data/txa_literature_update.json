@@ -1,0 +1,13 @@
+{
+  "provenance": "PubMed systematic update of Patel 2023 (PMID 36877159). Publication window 2022-10-01 to 2026-07-11; searched 2026-07-11; 11 complementary queries, 51 unique PMIDs screened by abstract; conservative inclusion = genuine accidental neuraxial (intrathecal/spinal/epidural) tranexamic-acid case reports with a reported patient outcome, published AFTER Patel's September-2022 cutoff (i.e. additions Patel could not have included). Each PMID independently metadata-verified via the PubMed connector.",
+  "patel_baseline": {"pmid": "36877159", "cases": 22, "deaths": 8, "through": "2022-09"},
+  "additional_cases": [
+    {"pmid": "39445087", "citekey": "samuel2024", "first_author": "Samuel", "year": 2024, "journal": "Case Rep Anesthesiol", "route": "intrathecal", "context": "spinal anaesthesia for caesarean; TXA given instead of hyperbaric bupivacaine", "outcome": "death"},
+    {"pmid": "37463777", "citekey": "costa2023", "first_author": "Costa", "year": 2023, "journal": "BMJ Case Rep", "route": "spinal", "context": "spinal anaesthesia; TXA instead of prilocaine; self-reported as the 28th reported case", "outcome": "recovered"},
+    {"pmid": "36793087", "citekey": "harby2023", "first_author": "Harby", "year": 2023, "journal": "J Med Case Rep", "route": "intrathecal", "context": "400 mg intrathecal injection error", "outcome": "survived_acute"},
+    {"pmid": "40994401", "citekey": "dewar2025", "first_author": "Dewar", "year": 2025, "journal": "Clin Toxicol (Phila)", "route": "intrathecal", "context": "inadvertent intrathecal injection; downstream CSF-lavage technical report", "outcome": "recovered"},
+    {"pmid": "42385474", "citekey": "vonwendt2026", "first_author": "von Wendt", "year": 2026, "journal": "Int J Obstet Anesth", "route": "epidural", "context": "postpartum analgesia; TXA instead of lidocaine into the lumbar epidural space", "outcome": "recovered"}
+  ],
+  "tally": {"n_additional": 5, "n_intrathecal_or_spinal": 4, "n_epidural": 1, "n_deaths": 1, "n_permanent_harm": 0},
+  "note": "Literature layer only; does NOT enter the frozen FAERS analysis. The ~5 documented events/year burden floor in burden_floor.json is unchanged (FAERS 4.7/yr + Patel 5.3/yr). This update documents continued accrual after Patel's cutoff, consistent with the FAERS temporal analysis (no decline) and incomplete/heterogeneous NRFit adoption (Konijn 2023)."
+}

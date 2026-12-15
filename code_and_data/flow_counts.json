@@ -1,0 +1,15 @@
+{
+  "raw_demo_rows": 20113765,
+  "deduped_cases_N": 17223614,
+  "deleted_cases": 225016,
+  "death_reports": 1485690,
+  "ME_report_space": 918917,
+  "panel_PS_anyroute": 119035,
+  "panel_PS_perioperative": 39258,
+  "panel_PS_periop_with_error": 2605,
+  "conditions_signals": {
+    "main_narrowPS": 34,
+    "sensRoute_broadPS": 33,
+    "sensRole_narrowPSSS": 31
+  }
+}

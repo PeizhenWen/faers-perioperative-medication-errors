@@ -1,0 +1,314 @@
+{
+ "n_adjudicators": 3,
+ "unanimous": 155,
+ "ties_needing_arbiter": 0,
+ "agreement": {
+  "pairwise_cohen_kappa": {
+   "A-B": 0.727,
+   "A-C": 0.879,
+   "B-C": 0.697
+  },
+  "fleiss_kappa": 0.7637
+ },
+ "arm_A_algorithm_positive": {
+  "n": 150,
+  "perioperative": 48,
+  "not_perioperative": 17,
+  "indeterminate": 85,
+  "PPV_conservative": [
+   32.0,
+   25.1,
+   39.8
+  ],
+  "PPV_determinate": [
+   73.8,
+   62.0,
+   83.0
+  ],
+  "indeterminate_pct": 56.7
+ },
+ "arm_B_algorithm_negative": {
+  "n": 50,
+  "perioperative": 5,
+  "not_perioperative": 30,
+  "indeterminate": 15,
+  "PPV_conservative": [
+   10.0,
+   4.3,
+   21.4
+  ],
+  "PPV_determinate": [
+   14.3,
+   6.3,
+   29.4
+  ],
+  "indeterminate_pct": 30.0
+ },
+ "arm_B_false_negative_rate": [
+  10.0,
+  4.3,
+  21.4
+ ],
+ "by_drug": {
+  "bupivacaine": {
+   "n": 11,
+   "perioperative": 8,
+   "not_perioperative": 1,
+   "indeterminate": 2,
+   "PPV_conservative": [
+    72.7,
+    43.4,
+    90.3
+   ],
+   "PPV_determinate": [
+    88.9,
+    56.5,
+    98.0
+   ],
+   "indeterminate_pct": 18.2
+  },
+  "epinephrine": {
+   "n": 63,
+   "perioperative": 3,
+   "not_perioperative": 10,
+   "indeterminate": 50,
+   "PPV_conservative": [
+    4.8,
+    1.6,
+    13.1
+   ],
+   "PPV_determinate": [
+    23.1,
+    8.2,
+    50.3
+   ],
+   "indeterminate_pct": 79.4
+  },
+  "fentanyl": {
+   "n": 17,
+   "perioperative": 3,
+   "not_perioperative": 4,
+   "indeterminate": 10,
+   "PPV_conservative": [
+    17.6,
+    6.2,
+    41.0
+   ],
+   "PPV_determinate": [
+    42.9,
+    15.8,
+    75.0
+   ],
+   "indeterminate_pct": 58.8
+  },
+  "lidocaine": {
+   "n": 15,
+   "perioperative": 6,
+   "not_perioperative": 1,
+   "indeterminate": 8,
+   "PPV_conservative": [
+    40.0,
+    19.8,
+    64.3
+   ],
+   "PPV_determinate": [
+    85.7,
+    48.7,
+    97.4
+   ],
+   "indeterminate_pct": 53.3
+  },
+  "norepinephrine": {
+   "n": 5,
+   "perioperative": 0,
+   "not_perioperative": 1,
+   "indeterminate": 4,
+   "PPV_conservative": [
+    0.0,
+    0.0,
+    43.4
+   ],
+   "PPV_determinate": [
+    0.0,
+    0.0,
+    79.3
+   ],
+   "indeterminate_pct": 80.0
+  },
+  "ropivacaine": {
+   "n": 7,
+   "perioperative": 6,
+   "not_perioperative": 0,
+   "indeterminate": 1,
+   "PPV_conservative": [
+    85.7,
+    48.7,
+    97.4
+   ],
+   "PPV_determinate": [
+    100.0,
+    61.0,
+    100.0
+   ],
+   "indeterminate_pct": 14.3
+  },
+  "tranexamic acid": {
+   "n": 10,
+   "perioperative": 7,
+   "not_perioperative": 0,
+   "indeterminate": 3,
+   "PPV_conservative": [
+    70.0,
+    39.7,
+    89.2
+   ],
+   "PPV_determinate": [
+    100.0,
+    64.6,
+    100.0
+   ],
+   "indeterminate_pct": 30.0
+  }
+ },
+ "by_error_type": {
+  "DoseError": {
+   "n": 42,
+   "perioperative": 13,
+   "not_perioperative": 5,
+   "indeterminate": 24,
+   "PPV_conservative": [
+    31.0,
+    19.1,
+    46.0
+   ],
+   "PPV_determinate": [
+    72.2,
+    49.1,
+    87.5
+   ],
+   "indeterminate_pct": 57.1
+  },
+  "LASA": {
+   "n": 27,
+   "perioperative": 11,
+   "not_perioperative": 3,
+   "indeterminate": 13,
+   "PPV_conservative": [
+    40.7,
+    24.5,
+    59.3
+   ],
+   "PPV_determinate": [
+    78.6,
+    52.4,
+    92.4
+   ],
+   "indeterminate_pct": 48.1
+  },
+  "RouteError": {
+   "n": 46,
+   "perioperative": 16,
+   "not_perioperative": 5,
+   "indeterminate": 25,
+   "PPV_conservative": [
+    34.8,
+    22.7,
+    49.2
+   ],
+   "PPV_determinate": [
+    76.2,
+    54.9,
+    89.4
+   ],
+   "indeterminate_pct": 54.3
+  },
+  "TimingOther": {
+   "n": 35,
+   "perioperative": 8,
+   "not_perioperative": 4,
+   "indeterminate": 23,
+   "PPV_conservative": [
+    22.9,
+    12.1,
+    39.0
+   ],
+   "PPV_determinate": [
+    66.7,
+    39.1,
+    86.2
+   ],
+   "indeterminate_pct": 65.7
+  }
+ },
+ "excluding_epinephrine": {
+  "n": 87,
+  "perioperative": 45,
+  "not_perioperative": 7,
+  "indeterminate": 35,
+  "PPV_conservative": [
+   51.7,
+   41.4,
+   61.9
+  ],
+  "PPV_determinate": [
+   86.5,
+   74.7,
+   93.3
+  ],
+  "indeterminate_pct": 40.2
+ },
+ "headline_seven_drugs": {
+  "n": 53,
+  "perioperative": 35,
+  "not_perioperative": 2,
+  "indeterminate": 16,
+  "PPV_conservative": [
+   66.0,
+   52.6,
+   77.3
+  ],
+  "PPV_determinate": [
+   94.6,
+   82.3,
+   98.5
+  ],
+  "indeterminate_pct": 30.2
+ },
+ "table1_priority_drugs": {
+  "n": 56,
+  "perioperative": 32,
+  "not_perioperative": 3,
+  "indeterminate": 21,
+  "PPV_conservative": [
+   57.1,
+   44.1,
+   69.2
+  ],
+  "PPV_determinate": [
+   91.4,
+   77.6,
+   97.0
+  ],
+  "indeterminate_pct": 37.5
+ },
+ "versus_model_adjudication": {
+  "n_compared": 200,
+  "identical_verdicts": 166,
+  "raw_agreement": [
+   83.0,
+   77.2,
+   87.6
+  ],
+  "cross_tab": {
+   "clinician=indeterminate|model=indeterminate": 68,
+   "clinician=indeterminate|model=not_perioperative": 27,
+   "clinician=indeterminate|model=perioperative": 5,
+   "clinician=not_perioperative|model=indeterminate": 1,
+   "clinician=not_perioperative|model=not_perioperative": 46,
+   "clinician=not_perioperative|model=perioperative": 0,
+   "clinician=perioperative|model=indeterminate": 1,
+   "clinician=perioperative|model=not_perioperative": 0,
+   "clinician=perioperative|model=perioperative": 52
+  }
+ }
+}

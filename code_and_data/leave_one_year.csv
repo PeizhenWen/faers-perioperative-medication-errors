@@ -1,0 +1,5 @@
+drug,error_cat,n_fits,ROR_min,ROR_max,all_remain_signal
+tranexamic acid,RouteError,13,19.7,30.37,1
+tranexamic acid,LASA,13,45.83,60.32,1
+rocuronium,LASA,13,10.32,14.52,1
+vecuronium,LASA,13,90.42,142.01,1

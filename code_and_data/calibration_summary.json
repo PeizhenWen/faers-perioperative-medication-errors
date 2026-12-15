@@ -1,0 +1,120 @@
+{
+  "rordeath_empirical_null": {
+    "center": 0.914,
+    "sd": 1.454,
+    "sd_used": 1.454,
+    "n_total": 68,
+    "n_null_fit": 64
+  },
+  "credible_calibrated": [
+    {
+      "drug": "ropivacaine",
+      "error_cat": "LASA",
+      "ROR_death": 26.39,
+      "z": 6.06,
+      "q_cal": 0.0015,
+      "survives": 1
+    },
+    {
+      "drug": "vecuronium",
+      "error_cat": "LASA",
+      "ROR_death": 20.1,
+      "z": 4.79,
+      "q_cal": 0.017,
+      "survives": 1
+    },
+    {
+      "drug": "tranexamic acid",
+      "error_cat": "LASA",
+      "ROR_death": 10.19,
+      "z": 6.78,
+      "q_cal": 0.0006,
+      "survives": 1
+    },
+    {
+      "drug": "lidocaine",
+      "error_cat": "LASA",
+      "ROR_death": 7.65,
+      "z": 5.83,
+      "q_cal": 0.002,
+      "survives": 1
+    },
+    {
+      "drug": "rocuronium",
+      "error_cat": "LASA",
+      "ROR_death": 7.28,
+      "z": 4.42,
+      "q_cal": 0.0247,
+      "survives": 1
+    },
+    {
+      "drug": "tranexamic acid",
+      "error_cat": "RouteError",
+      "ROR_death": 6.93,
+      "z": 6.37,
+      "q_cal": 0.001,
+      "survives": 1
+    },
+    {
+      "drug": "norepinephrine",
+      "error_cat": "DoseError",
+      "ROR_death": 5.6,
+      "z": 4.23,
+      "q_cal": 0.0309,
+      "survives": 1
+    },
+    {
+      "drug": "bupivacaine",
+      "error_cat": "RouteError",
+      "ROR_death": 5.28,
+      "z": 4.65,
+      "q_cal": 0.0185,
+      "survives": 1
+    },
+    {
+      "drug": "bupivacaine",
+      "error_cat": "LASA",
+      "ROR_death": 4.85,
+      "z": 2.96,
+      "q_cal": 0.1744,
+      "survives": 0
+    },
+    {
+      "drug": "epinephrine",
+      "error_cat": "LASA",
+      "ROR_death": 3.08,
+      "z": 2.85,
+      "q_cal": 0.1829,
+      "survives": 0
+    },
+    {
+      "drug": "epinephrine",
+      "error_cat": "DoseError",
+      "ROR_death": 2.26,
+      "z": 3.25,
+      "q_cal": 0.1322,
+      "survives": 0
+    }
+  ],
+  "n_credible": 11,
+  "n_survive": 8,
+  "calibrated_bh_over_all_cells": {
+    "family_size": 64,
+    "note": "Benjamini-Hochberg re-applied over ALL non-fentanyl combinations with a computable z-score (selection-free family) rather than within the 11 already-selected credible signals.",
+    "n_credible": 11,
+    "n_survive": 4,
+    "n_q05_all_cells": 4,
+    "no_new_discovery": true,
+    "survivors": [
+      "lidocaine·LASA",
+      "ropivacaine·LASA",
+      "tranexamic acid·LASA",
+      "tranexamic acid·RouteError"
+    ]
+  },
+  "withindrug_empirical_null": {
+    "center": 0.239,
+    "sd": 1.056,
+    "n_null_fit": 63
+  }
+}

@@ -1,0 +1,53 @@
+drug,error_cat,stratum,n,n_death,ROR_death,lo,hi
+rocuronium,LASA,HCP,24,1,0.98,0.13,7.27
+rocuronium,LASA,nonHCP,11,5,38.55,11.76,126.35
+rocuronium,LASA,US,17,2,7.79,1.78,34.07
+rocuronium,LASA,exUS,18,4,3.21,1.06,9.75
+vecuronium,LASA,HCP,8,2,7.53,1.52,37.31
+vecuronium,LASA,nonHCP,3,2,92.51,8.39,1020.33
+vecuronium,LASA,US,10,3,25.05,6.48,96.87
+vecuronium,LASA,exUS,1,1,33.68,1.37,826.84
+bupivacaine,RouteError,HCP,42,5,3.05,1.2,7.77
+bupivacaine,RouteError,nonHCP,27,4,8.05,2.78,23.27
+bupivacaine,RouteError,US,43,4,5.99,2.14,16.78
+bupivacaine,RouteError,exUS,26,5,2.67,1.01,7.09
+bupivacaine,LASA,HCP,23,2,2.15,0.5,9.18
+bupivacaine,LASA,nonHCP,10,2,11.56,2.46,54.46
+bupivacaine,LASA,US,27,1,2.25,0.3,16.56
+bupivacaine,LASA,exUS,6,3,11.23,2.27,55.64
+ropivacaine,LASA,HCP,7,4,30.13,6.74,134.62
+ropivacaine,LASA,nonHCP,7,2,18.5,3.59,95.38
+ropivacaine,LASA,US,2,0,11.68,0.56,243.41
+ropivacaine,LASA,exUS,12,6,11.23,3.62,34.83
+lidocaine,LASA,HCP,46,8,4.76,2.22,10.2
+lidocaine,LASA,nonHCP,10,2,11.56,2.46,54.46
+lidocaine,LASA,US,41,9,16.44,7.85,34.45
+lidocaine,LASA,exUS,15,1,0.8,0.11,6.1
+norepinephrine,DoseError,HCP,36,5,3.64,1.42,9.37
+norepinephrine,DoseError,nonHCP,15,2,7.12,1.61,31.54
+norepinephrine,DoseError,US,25,4,11.13,3.82,32.43
+norepinephrine,DoseError,exUS,26,3,1.46,0.44,4.88
+epinephrine,LASA,HCP,51,2,0.92,0.22,3.79
+epinephrine,LASA,nonHCP,36,5,7.46,2.9,19.19
+epinephrine,LASA,US,64,5,4.95,1.99,12.34
+epinephrine,LASA,exUS,23,2,1.07,0.25,4.56
+epinephrine,DoseError,HCP,104,5,1.14,0.46,2.8
+epinephrine,DoseError,nonHCP,178,12,3.35,1.86,6.01
+epinephrine,DoseError,US,181,11,3.78,2.06,6.96
+epinephrine,DoseError,exUS,101,6,0.71,0.31,1.62
+fentanyl,RouteError,HCP,233,208,191.25,126.25,289.71
+fentanyl,RouteError,nonHCP,31,17,56.23,27.71,114.09
+fentanyl,RouteError,US,228,210,692.91,428.04,1121.69
+fentanyl,RouteError,exUS,36,15,8.03,4.14,15.58
+fentanyl,DoseError,HCP,21,3,3.77,1.11,12.78
+fentanyl,DoseError,nonHCP,22,6,17.35,6.79,44.35
+fentanyl,DoseError,US,24,4,11.69,3.99,34.2
+fentanyl,DoseError,exUS,19,5,4.01,1.44,11.14
+tranexamic acid,RouteError,HCP,54,10,5.14,2.58,10.21
+tranexamic acid,RouteError,nonHCP,25,3,6.31,1.89,21.08
+tranexamic acid,RouteError,US,55,3,3.37,1.05,10.8
+tranexamic acid,RouteError,exUS,24,10,8.02,3.56,18.07
+tranexamic acid,LASA,HCP,28,4,3.77,1.31,10.85
+tranexamic acid,LASA,nonHCP,21,7,23.14,9.34,57.33
+tranexamic acid,LASA,US,20,4,14.61,4.88,43.71
+tranexamic acid,LASA,exUS,29,7,3.57,1.53,8.37

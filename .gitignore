@@ -1,0 +1,8 @@
+# build products and OS noise
+Figures/
+__pycache__/
+*.pyc
+.DS_Store
+code_and_data/supplement_generated.md
+*.docx
+*.pdf

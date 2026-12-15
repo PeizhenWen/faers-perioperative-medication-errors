@@ -1,0 +1,124 @@
+{
+  "provenance": {
+    "note": "stratum-specific ROR_death; see provenance_strata.csv",
+    "fentanyl_route_exUS": [
+      {
+        "n": 36,
+        "n_death": 15,
+        "ROR_death": 8.03
+      }
+    ],
+    "txa_route_exUS": [
+      {
+        "n": 24,
+        "n_death": 10,
+        "ROR_death": 8.02
+      }
+    ]
+  },
+  "active_comparator_MH": [
+    {
+      "error_cat": "RouteError",
+      "k_drugs": 14,
+      "MH_OR_death": 4.03,
+      "MH_OR_death_lo": 3.33,
+      "MH_OR_death_hi": 4.89,
+      "MH_OR_death_no_fentanyl": 1.07,
+      "MH_OR_death_no_fentanyl_lo": 0.76,
+      "MH_OR_death_no_fentanyl_hi": 1.5
+    },
+    {
+      "error_cat": "LASA",
+      "k_drugs": 20,
+      "MH_OR_death": 1.43,
+      "MH_OR_death_lo": 1.07,
+      "MH_OR_death_hi": 1.92,
+      "MH_OR_death_no_fentanyl": 1.58,
+      "MH_OR_death_no_fentanyl_lo": 1.17,
+      "MH_OR_death_no_fentanyl_hi": 2.13
+    },
+    {
+      "error_cat": "DoseError",
+      "k_drugs": 17,
+      "MH_OR_death": 1.0,
+      "MH_OR_death_lo": 0.76,
+      "MH_OR_death_hi": 1.33,
+      "MH_OR_death_no_fentanyl": 1.13,
+      "MH_OR_death_no_fentanyl_lo": 0.83,
+      "MH_OR_death_no_fentanyl_hi": 1.52
+    },
+    {
+      "error_cat": "TimingOther",
+      "k_drugs": 17,
+      "MH_OR_death": 0.69,
+      "MH_OR_death_lo": 0.47,
+      "MH_OR_death_hi": 1.0,
+      "MH_OR_death_no_fentanyl": 0.78,
+      "MH_OR_death_no_fentanyl_lo": 0.53,
+      "MH_OR_death_no_fentanyl_hi": 1.16
+    }
+  ],
+  "toxidrome_concordance": {
+    "tranexamic acid·RouteError": {
+      "n_death": 13,
+      "pct_death_with_expected_syndrome": 0.0
+    },
+    "fentanyl·RouteError": {
+      "n_death": 225,
+      "pct_death_with_expected_syndrome": 1.8
+    },
+    "vecuronium·LASA": {
+      "n_death": 4,
+      "pct_death_with_expected_syndrome": 0.0
+    },
+    "rocuronium·LASA": {
+      "n_death": 6,
+      "pct_death_with_expected_syndrome": 0.0
+    }
+  },
+  "indication_profile": [
+    {
+      "drug": "tranexamic acid",
+      "error_cat": "RouteError",
+      "pct_perioperative_indication": 40.5,
+      "pct_with_indication": 46.8
+    },
+    {
+      "drug": "tranexamic acid",
+      "error_cat": "LASA",
+      "pct_perioperative_indication": 26.5,
+      "pct_with_indication": 34.7
+    },
+    {
+      "drug": "fentanyl",
+      "error_cat": "RouteError",
+      "pct_perioperative_indication": 2.7,
+      "pct_with_indication": 9.5
+    },
+    {
+      "drug": "fentanyl",
+      "error_cat": "DoseError",
+      "pct_perioperative_indication": 27.9,
+      "pct_with_indication": 62.8
+    },
+    {
+      "drug": "bupivacaine",
+      "error_cat": "RouteError",
+      "pct_perioperative_indication": 46.4,
+      "pct_with_indication": 72.5
+    },
+    {
+      "drug": "vecuronium",
+      "error_cat": "LASA",
+      "pct_perioperative_indication": 0.0,
+      "pct_with_indication": 9.1
+    },
+    {
+      "drug": "rocuronium",
+      "error_cat": "LASA",
+      "pct_perioperative_indication": 8.6,
+      "pct_with_indication": 22.9
+    }
+  ],
+  "fentanyl_route_deaths_frac_2016_2019": 0.644
+}
